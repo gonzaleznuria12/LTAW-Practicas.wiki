@@ -1,4 +1,4 @@
-![](https://www.europapress.es/cultura/cine-00128/noticia-subasta-batpod-moto-batman-caballero-oscuro-20160906124134.html)
+![](https://www.autobild.es/practicos/ducati-todas-las-motos-sus-precios-actualizados-311549)
 # Indice
 * [Introducción](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda#introducción)
 * Funcionamiento
