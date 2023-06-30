@@ -2,7 +2,6 @@
 ***
 ### CV
 ![](https://i.blogs.es/66161b/spiderman-across-the-spiderverse-2/1366_2000.jpeg)
-## CV
 Nombre: Nuria Gonzalez
 > 
 Aficiones: Los videojuegos, motos y baloncesto.
