@@ -2,7 +2,7 @@
 
 ## Documentacion
 
-* Practica 1
+* [Practica 1](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda)
 * Practica 2
 * Practica 3
 * Practica 4
