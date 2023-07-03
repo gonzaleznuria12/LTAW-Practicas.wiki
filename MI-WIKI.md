@@ -30,4 +30,3 @@ Nombre: Nuria Gonzalez
 >  Creadora de videojuegos. 
 > 
 ## Equipo
-
