@@ -4,7 +4,9 @@
 ![](https://i.blogs.es/66161b/spiderman-across-the-spiderverse-2/1366_2000.jpeg)
 Nombre: Nuria Gonzalez
 > 
-##  Aficiones: Los videojuegos, motos y baloncesto.
+##  Aficiones
+> 
+Los videojuegos, motos y baloncesto.
 > 
 ##  Vida laboral:
  > 
@@ -16,7 +18,6 @@ Nombre: Nuria Gonzalez
 > 
 ##  Contacto: 
 > 
-# 
 * nuriagonzalez312@gmail.com
 
  * 66008137
@@ -27,6 +28,7 @@ Nombre: Nuria Gonzalez
  * Universidad Rey Juan Carlos
 > 
 ## Objetivo laboral:
->  Creadora de videojuegos. 
+> 
+ Creadora de videojuegos. 
 > 
 ## Equipo
