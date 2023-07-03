@@ -1,6 +1,14 @@
 
 ![gatos](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/5b18d783-d4bb-4f67-8938-d1ddacbd2c35)
-
+# Indice
+* [Introduccion](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#introduccion)
+* [Frond-end](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#frond-end)
+* [Usuarios](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#usuarios)
+* [Carrito de compra](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#carrito-de-compra)
+* [Procesamiento de compra](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#procesamiento-de-compra)
+* [Manual de usuario](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#manual-de-usuario)
+* [Autores](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#manual-de-usuario)
+* [Licencia](https://github.com/gonzaleznuria12/LTAW-Practicas/wiki/Tienda-2#manual-de-usuario)
 # Introduccion
 El objetivo de esta práctica es ampliar la tienda on-line de la práctica 1 para incluir las nuevas características
 # Frond-end
