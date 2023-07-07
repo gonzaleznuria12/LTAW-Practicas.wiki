@@ -47,4 +47,10 @@ Los videojuegos, motos y baloncesto.
 ##  Licencia
 ![Captura desde 2023-07-03 15-49-27](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/42a4a867-15bb-486b-9b87-e57c052b6d39)
 
+# Autores:
+> 
+[Nuria Gonzalez](https://github.com/gonzaleznuria12)
+# Licencia
+![Captura desde 2023-07-03 15-49-27](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/42a4a867-15bb-486b-9b87-e57c052b6d39)
+
 
