@@ -1,3 +1,6 @@
+
+![my-hero-academia-1580210071](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/77a38957-a7e1-47fa-85c2-f112182bd451)
+
 # Documentacion tecnica
 
 
@@ -18,15 +21,29 @@ En la parte del cliente declararemos la funcion de audio con un tono para que cu
 # Funcionamiento
 * Primero descargaremos la tienda.
 * Haremos uso de los siguiente comandos para instalar los modulos necesarios:
-   npm i websocket > 
-   npm i socket.io > 
-   npm i express > 
+   npm install > 
    npm i colors > 
+   npm i express > 
+   npm i socket.io > 
+![Captura de Pantalla 2023-07-07 a las 9 08 11](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/41ff8f8a-d4a2-44ff-b881-0f25e6b06dd9)
+![Captura de Pantalla 2023-07-07 a las 9 07 29](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/4da6ef42-b62d-4a42-a588-6f5052769e55)
+![Captura de Pantalla 2023-07-07 a las 9 06 40](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/235292dd-6b7c-4ba0-a521-dfab896b5a5a)
+
 * Finalmente en el terminal haremos uso del siguiente comando:
+
+![Captura de Pantalla 2023-07-07 a las 9 06 40](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/3a6e6dda-a3eb-4d82-bb95-91e75651999a)
+
 
 [Nuria Gonzalez](https://github.com/gonzaleznuria12)
 # Licencia
 ![Captura desde 2023-07-03 15-49-27](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/42a4a867-15bb-486b-9b87-e57c052b6d39)
+> 
+Finalmente adjunto una foto de como se vería el chat:
 
+![Captura de Pantalla 2023-07-07 a las 9 18 01](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/361b2931-66c7-4df5-b421-f14779dbe429)
 
-
+# Autores:
+> 
+[Nuria Gonzalez](https://github.com/gonzaleznuria12)
+# Licencia
+![Captura desde 2023-07-03 15-49-27](https://github.com/gonzaleznuria12/LTAW-Practicas/assets/99330389/42a4a867-15bb-486b-9b87-e57c052b6d39)
